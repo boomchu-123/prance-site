@@ -1,0 +1,8 @@
+body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; color: #1a1a1a; background: #fff; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { font-size: 2rem; margin: 0.5rem 0 0.25rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+h3 { font-size: 1rem; margin-top: 1.5rem; }
+.meta { color: #666; margin-top: 0; }
+a { color: inherit; }
+@media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } .meta { color: #999; } }
